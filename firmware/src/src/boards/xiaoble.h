@@ -14,6 +14,8 @@
 #define HAS_CENTERBTN
 #define HAS_PPMIN
 #define HAS_PPMOUT
+#define HAS_PWMOUTPUTS
+#define HAS_4CH_PWM
 #define HAS_3CH_ANALOG
 #define HAS_VOLTMON
 
@@ -50,6 +52,10 @@
   PIN(CENTER_BTN,   NRFPIN(1, 13), "P1.13 D8") \
   PIN(PPMOUT,       NRFPIN(1, 15), "P1.15 D10") \
   PIN(PPMIN,        NRFPIN(1, 14), "P1.14 D9") \
+  PIN(PWM0,         NRFPIN(0,  4), "P0.04 D4 PWM Ch0") \
+  PIN(PWM1,         NRFPIN(0,  5), "P0.05 D5 PWM Ch1") \
+  PIN(PWM2,         NRFPIN(0, 30), "P0.30 PWM Ch2 (Green LED)") \
+  PIN(PWM3,         NRFPIN(0, 29), "P0.29 D3 PWM Ch3") \
   PIN(VOLTMON,      NRFPIN(0, 31), "P0.31 Analog Battery Voltage") \
   PIN(ANBATT_ENA,   NRFPIN(0, 14), "P0.14 Battery Monitor Enable") \
   PIN(AN0,          NRFPIN(0,  3), "P0.03 Analog 1 (AIN_1)") \
